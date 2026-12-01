@@ -86,6 +86,17 @@ Archivo: `playwright.config.ts`
 - Reporte: HTML.
 - Trace: disponible en el primer reintento.
 
+## Instalación
+
+Para clonar y preparar el proyecto en un entorno local:
+
+```bash
+git clone [https://github.com/vascogomez/qa-automation-playwright.git](https://github.com/vascogomez/qa-automation-playwright.git)
+cd qa-automation-playwright
+npm install
+npx playwright install
+```
+
 ## Ejecución de pruebas
 
 Para ejecutar los tests:
